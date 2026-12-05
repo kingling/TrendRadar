@@ -1,0 +1,135 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 222</p><p>生成时间: 2026-12-05 17:32:19</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">国产 中国</td>
+                <td class="count">12</td>
+                <td class="percentage">5.41%</td>
+                <td class="titles"><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/05/c4868a065a814ba8b769be92cdd5f430.html" target="_blank" class="news-link">英媒：中国寻求规范“人机交互硬性边界”</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/05/974b98d93da04c40ae3152a296c1d7e2.html" target="_blank" class="news-link">韩媒：韩企与中国药企合作已是“必选项”</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E5%8A%A0%E9%80%9F%E6%B1%87%E8%81%9A%23&amp;t=31&amp;band_rank=3&amp;Refer=top" target="_blank" class="news-link">中国经济新动能加速汇聚</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/490.htm" target="_blank" class="news-link">荣耀中国区人事调整：林林调任电商部长，“荣耀平板利用哥”接任全场景业务部部长</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2112199853606434033" target="_blank" class="news-link">如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/475.htm" target="_blank" class="news-link">中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%9B%9E%E5%BA%94%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%89%93%E6%AD%BB&amp;t=31&amp;band_rank=12&amp;Refer=top" target="_blank" class="news-link">马斯克回应中国厨师纽约地铁被打死</a> [12] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34624463" target="_blank" class="news-link">近期发生多起中国游客在泰失踪失联事件，泰国发布七项保护游客安全措施</a> [17] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/447.htm" target="_blank" class="news-link">海军 183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放</a> [22] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7715622428089582090/" target="_blank" class="news-link">斯诺克英锦赛3名中国球员进4强</a> [23] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7715642136992943658/" target="_blank" class="news-link">大众汽车在中国为什么卖不动了</a> [26] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E7%8E%AF%E7%90%83%E6%97%B6%E6%8A%A5%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%B2%A1%E6%9C%89%E2%80%9C%E5%8F%8D%E6%97%A5%E6%95%99%E8%82%B2%E2%80%9D" target="_blank" class="news-link">环球时报：中国没有“反日教育”</a> [26] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">8</td>
+                <td class="percentage">3.6%</td>
+                <td class="titles"><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E9%92%9F%E5%8D%97%E5%B1%B1%EF%BC%9AAI%E4%BC%AA%E9%80%A0%E6%88%91%E7%9A%84%E5%A3%B0%E9%9F%B3%E3%80%81%E6%88%91%E7%9A%84%E6%A0%B7%E5%AD%90" target="_blank" class="news-link">钟南山：AI伪造我的声音、我的样子</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E6%94%BB%E5%85%8B%E5%9B%9B%E7%BB%B4%E5%85%89%E6%BB%91%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3" target="_blank" class="news-link">AI攻克四维光滑庞加莱猜想</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/485.htm" target="_blank" class="news-link">比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2112495874643342726" target="_blank" class="news-link">如何评价 OpenAI 公开最新成果，宣称否定四维光滑庞加莱猜想？</a> [11] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/468.htm" target="_blank" class="news-link">日本开发者向数据黑市投放 6 亿条 AI 假信息，故意建漏洞网站诱捕黑客</a> [11] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/457.htm" target="_blank" class="news-link">盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失</a> [13] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/448.htm" target="_blank" class="news-link">Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进</a> [21] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%E5%BC%80%E5%A7%8B%E6%90%9EAI%E4%BA%86" target="_blank" class="news-link">蜜雪冰城开始搞AI了</a> [22] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">5</td>
+                <td class="percentage">2.25%</td>
+                <td class="titles"><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E7%9A%84%E5%9B%BD%E6%B0%91%E4%B8%BB%E6%9D%83%E6%97%A5%E6%98%AF%E4%BB%80%E4%B9%88" target="_blank" class="news-link">韩国的国民主权日是什么</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34629889" target="_blank" class="news-link">环球时报社评：美国议员洋相百出，并不只是笑料</a> [15] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644427717.html" target="_blank" class="news-link">一名20多岁的年轻华人女性上周搭乘美国航空从纽约飞往芝加哥的班机，登机入座后竟被要求从头等舱降至经济舱，将座位让给白人乘客，工作人员甚至扬言报警。她质疑遭到种族歧视，公开交涉视频，迄今观看次数已突破5</a> [16] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644414124.html" target="_blank" class="news-link">为什么周恩来总理在国民党、在我党、在人民群众以及在国际，比如美国、英国这些人，政治对手中都享有崇高的声誉？没有一个人会说他的坏话。</a> [28] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E6%97%A5%E6%9C%AC%E6%99%8B%E7%BA%A7%E5%86%B3%E8%B5%9B&amp;t=31&amp;band_rank=29&amp;Refer=top" target="_blank" class="news-link">混团世界杯日本晋级决赛</a> [29] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">特斯拉</td>
+                <td class="count">4</td>
+                <td class="percentage">1.8%</td>
+                <td class="titles"><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E5%9B%BD%E8%A1%8C%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%A4%9C%E9%97%AF%E7%BA%BD%E5%8C%97%E9%A6%96%E6%B5%8B" target="_blank" class="news-link">国行特斯拉FSD夜闯纽北首测</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [抖音] <a href="https://www.douyin.com/hot/2782284" target="_blank" class="news-link">特斯拉FSD国内落地车主怎么看</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/450.htm" target="_blank" class="news-link">影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷</a> [19] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%E9%99%88%E9%9C%87%E5%AE%9E%E6%B5%8B%E7%89%B9%E6%96%AF%E6%8B%89FSD%E7%96%BE%E9%A9%B0%E6%A8%A1%E5%BC%8F&amp;t=31&amp;band_rank=30&amp;Refer=top" target="_blank" class="news-link">陈震实测特斯拉FSD疾驰模式</a> [30] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">谷歌 google</td>
+                <td class="count">4</td>
+                <td class="percentage">1.8%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2112199119024427845" target="_blank" class="news-link">谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2111929392238806207" target="_blank" class="news-link">如何看待谷歌 Antigravity（Gemini 开发平台）开始支持中国香港、中国澳门地区？</a> [16] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/442.htm" target="_blank" class="news-link">广告业务增速放缓，消息称谷歌 YouTube 洽谈向外部公司开放广告销售</a> [26] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/434.htm" target="_blank" class="news-link">谷歌 Antigravity 上线终端、Git 集成等功能，新增 80 多个插件</a> [27] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">微软</td>
+                <td class="count">2</td>
+                <td class="percentage">0.9%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/445.htm" target="_blank" class="news-link">微软 Edge 浏览器计划下月上线“AI 维修师”</a> [23] <font color='grey'>- 17时32分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/420.htm" target="_blank" class="news-link">微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI</a> [28] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td class="word">英伟达 NVIDIA</td>
+                <td class="count">1</td>
+                <td class="percentage">0.45%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/449.htm" target="_blank" class="news-link">英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架</a> [20] <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td class="word">机器人</td>
+                <td class="count">1</td>
+                <td class="percentage">0.45%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/491.htm" target="_blank" class="news-link">我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 17时32分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
