@@ -1,0 +1,119 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 123</p><p>生成时间: 2026-12-06 08:46:02</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">国产 中国</td>
+                <td class="count">8</td>
+                <td class="percentage">6.5%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/582.htm" target="_blank" class="news-link">全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7715806782907662345/" target="_blank" class="news-link">王楚钦：中国队永远是最强的</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/576.htm" target="_blank" class="news-link">我国轻型双模态战斗机 LDMF 模型中国航展首秀：有人、无人双构型，为枭龙的下一代多用途版本</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644435713.html" target="_blank" class="news-link">一名中国移民在美国公交车上</a> [15] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/566.htm" target="_blank" class="news-link">国产 9000 公斤级涡扇发动机首次亮相中国航展，具备完全自主知识产权</a> [17] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E4%BD%BF%E9%A6%86%E5%8F%91%E6%8F%90%E9%86%92%EF%BC%9A%E9%9D%9E%E5%BF%85%E8%A6%81%E4%B8%8D%E5%A4%96%E5%87%BA" target="_blank" class="news-link">中国驻沙特使馆发提醒：非必要不外出</a> [18] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/564.htm" target="_blank" class="news-link">国产大众汽车首次出口至北美市场，凌渡 GTS 车型正式登陆墨西哥</a> [19] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E6%89%A7%E6%95%99%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E9%9A%BE" target="_blank" class="news-link">执教中国男篮到底有多难</a> [28] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">6</td>
+                <td class="percentage">4.88%</td>
+                <td class="titles"><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E8%83%BD%E6%8B%BF%E5%88%B0%E5%A5%96%E9%87%91%E5%90%97" target="_blank" class="news-link">AI证明黎曼猜想能拿到奖金吗</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/579.htm" target="_blank" class="news-link">Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23Anthropic%E5%92%8COpenAI%E7%BD%95%E8%A7%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%23&amp;t=31&amp;band_rank=9&amp;Refer=top" target="_blank" class="news-link">Anthropic和OpenAI罕见联合声明</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2111721410225894551" target="_blank" class="news-link">张雪峰离世后，武亮称压力很大，峰学蔚来或将更多拥抱 AI，公司能摆脱对张雪峰个人 IP 的依赖吗？</a> [14] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/563.htm" target="_blank" class="news-link">消息称 OpenAI 年化营收约 500 亿美元，增长未达预期</a> [20] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/562.htm" target="_blank" class="news-link">Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学</a> [21] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">特斯拉</td>
+                <td class="count">4</td>
+                <td class="percentage">3.25%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/574.htm" target="_blank" class="news-link">特斯拉美国调价：Model Y L 贵了 2000 美元，Cybertruck 订购定金涨至四倍</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/571.htm" target="_blank" class="news-link">特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡</a> [12] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/569.htm" target="_blank" class="news-link">美国监管机构驳回召回 220 万辆特斯拉请愿：无证据显示车辆存在非预期加速问题，事故多为驾驶员操作失误</a> [14] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/567.htm" target="_blank" class="news-link">马斯克：特斯拉 AI4 芯片潜力还没榨干，AI5 先给 Optimus 人形机器人用</a> [16] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">英伟达 NVIDIA</td>
+                <td class="count">3</td>
+                <td class="percentage">2.44%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/580.htm" target="_blank" class="news-link">马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2112321945593181625" target="_blank" class="news-link">英伟达推迟提交 10‑Q 季报，称内控存在重大缺陷，股价下跌近 8%，影响有多大？英伟达可能会做哪些调整？</a> [11] <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/572.htm" target="_blank" class="news-link">IT早报 1206：英伟达 CEO 黄仁勋将再赴国会作证；CR450 动车组完成设计定型；比特币创 3 年来最低价格；英特尔确认多代 CPU 存在超线程硬件缺陷...</a> [11] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">3</td>
+                <td class="percentage">2.44%</td>
+                <td class="titles"><div class='new-title'>🆕 [凤凰网] <a href="https://news.ifeng.com/c/8yd05KbG1fK" target="_blank" class="news-link">42岁华人厨师遇袭身亡，美国华人愤怒了</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E4%BA%BA%E6%80%8E%E4%B9%88%E8%AF%84%E4%BB%B7LCK%E8%BD%AC%E4%BC%9A%E6%9C%9F%E6%93%8D%E4%BD%9C" target="_blank" class="news-link">韩国人怎么评价LCK转会期操作</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 08时46分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7715953828524199433/" target="_blank" class="news-link">美国非农数据不及预期比特币为何狠砸</a> [17] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">机器人</td>
+                <td class="count">1</td>
+                <td class="percentage">0.81%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/037/570.htm" target="_blank" class="news-link">中国首个，哈尔滨工程大学深海机器人研究院成立</a> [13] <font color='grey'>- 08时46分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
