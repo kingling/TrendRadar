@@ -1,0 +1,127 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 109</p><p>生成时间: 2026-12-20 08:28:48</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">11</td>
+                <td class="percentage">10.09%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/652.htm" target="_blank" class="news-link">22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/649.htm" target="_blank" class="news-link">OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/646.htm" target="_blank" class="news-link">美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/645.htm" target="_blank" class="news-link">Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/641.htm" target="_blank" class="news-link">魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS</a> [12] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2117316254675628189" target="_blank" class="news-link">Science 把 2026 年度科学突破授予「AI 改变数学」，对于这个结果你会意外吗？</a> [13] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/639.htm" target="_blank" class="news-link">AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾</a> [14] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/638.htm" target="_blank" class="news-link">对 21 世纪一无所知，复古 AI 聊天机器人 ChatY2K 亮相</a> [15] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/635.htm" target="_blank" class="news-link">苹果为 Siri 智能体招兵买马，进一步探索 AI 智能体布局</a> [18] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7720202798935147058/" target="_blank" class="news-link">清华博士用AI攻破数学难题为何被封号</a> [28] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%E7%9B%91%E6%8E%A7AI%E6%80%9D%E8%80%83%E5%8F%AA%E5%89%A93%E5%88%B012%E4%B8%AA%E6%9C%88&amp;t=31&amp;band_rank=30&amp;Refer=top" target="_blank" class="news-link">监控AI思考只剩3到12个月</a> [30] <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">国产 中国</td>
+                <td class="count">10</td>
+                <td class="percentage">9.17%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2117742550350160135" target="_blank" class="news-link">如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/651.htm" target="_blank" class="news-link">中国首个 20% 浓度皮下注射人免疫球蛋白上市：支持居家用药，单次治疗时间缩短至 0.5-2 小时</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34741715" target="_blank" class="news-link">特朗普：美国不生产芯片，芯片是中国造，来自中国台湾</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23&amp;t=31&amp;band_rank=3&amp;Refer=top" target="_blank" class="news-link">中国以自身发展为世界提供新机遇</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2117254698457744552" target="_blank" class="news-link">中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？</a> [12] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7721166590904913462/" target="_blank" class="news-link">《沙丘3》中国发行商道歉</a> [15] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E5%8F%B0%E8%88%86%E8%AE%BA%E7%A7%B0%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%B9%B6%E9%9D%9E%E5%8F%A3%E8%AF%AF%23&amp;t=31&amp;band_rank=17&amp;Refer=top" target="_blank" class="news-link">台舆论称特朗普提中国台湾并非口误</a> [17] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644750916.html" target="_blank" class="news-link">巴西人在中国旅游18天的总结，“最差的城市就是香港”</a> [20] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8A%AF%E7%89%87%E6%98%AF%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E7%94%9F%E4%BA%A7%E7%9A%84" target="_blank" class="news-link">特朗普称芯片是在中国台湾生产的</a> [26] <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644722656.html" target="_blank" class="news-link">英文直译的中国各省份 ​​​！</a> [27] <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">微软</td>
+                <td class="count">3</td>
+                <td class="percentage">2.75%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/648.htm" target="_blank" class="news-link">微软 IIS 漏洞惹祸：美国司法部确认警报系统遭黑客入侵、国务院关停多套系统火速打补丁</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/644.htm" target="_blank" class="news-link">IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进 Win11 优化；27.88 万元起新蔚来 ET5T 发布...</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/640.htm" target="_blank" class="news-link">买断版也逃不过：微软停用 Office 2016 在线视频插入功能</a> [13] <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">2</td>
+                <td class="percentage">1.83%</td>
+                <td class="titles"><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7721005403115504178/" target="_blank" class="news-link">远程导弹六连射 日本为何肆无忌惮</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时28分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7720963114124182067/" target="_blank" class="news-link">泽连斯基感谢日本追加35亿美元援助</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">比亚迪</td>
+                <td class="count">1</td>
+                <td class="percentage">0.92%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2116843018527438646" target="_blank" class="news-link">如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？</a> [11] <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">谷歌 google</td>
+                <td class="count">1</td>
+                <td class="percentage">0.92%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/044/643.htm" target="_blank" class="news-link">谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td class="word">机器人</td>
+                <td class="count">1</td>
+                <td class="percentage">0.92%</td>
+                <td class="titles"><div class='new-title'>🆕 [抖音] <a href="https://www.douyin.com/hot/2818484" target="_blank" class="news-link">王小羽vs羽毛球机器人</a> [27] <font color='grey'>- 08时28分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
