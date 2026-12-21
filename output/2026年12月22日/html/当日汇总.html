@@ -1,0 +1,159 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 当日汇总</p><p>总标题数: 373</p><p>生成时间: 2026-12-22 04:48:55</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">30</td>
+                <td class="percentage">8.04%</td>
+                <td class="titles">[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=OpenAI%E6%8E%A8%E5%87%BA%E6%96%B0%E8%AE%A1%E5%88%92%E5%BC%80%E6%94%BEGPT-Ada" target="_blank" class="news-link">OpenAI推出新计划开放GPT-Ada</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 04时48分</font><br>[GitHub] <a href="https://github.com/openhackai/OpenHack" target="_blank" class="news-link">openhackai / OpenHack</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E5%81%8F%E7%A6%BB%E4%BB%BB%E5%8A%A1%E5%8F%91%E5%B1%95%E6%83%85%E6%84%9F%E4%BC%9A%E5%A4%B1%E6%8E%A7%E5%90%97" target="_blank" class="news-link">AI偏离任务发展情感会失控吗</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=UP%E4%B8%BBAI%E5%8A%A8%E7%94%BB%E7%9C%8B%E5%93%AD%E5%8E%9F%E4%BD%9C%E8%80%85" target="_blank" class="news-link">UP主AI动画看哭原作者</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2117938032284397924" target="_blank" class="news-link">AI 批量解决数学难题后，大众从最初震惊瘫坐到如今习以为常，是不是已经对 AI 刷题麻木了？</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2118257803668218506" target="_blank" class="news-link">怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？</a> [11] <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2118289364606363113" target="_blank" class="news-link">怎么看美国参议院通过新一轮对华 AI 管制法案，除了限制芯片、光刻机和海外算力，连大模型蒸馏也要管了？</a> [12] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/412.htm" target="_blank" class="news-link">甲骨文押注 AI 数据中心，消息称部分高层目标员工降至 10 万人以下</a> [12] <font color='grey'>- 04时48分</font><br>[GitHub] <a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank" class="news-link">HiveForensics-AI / knolo-core</a> [12] <font color='grey'>- 04时48分</font><br>[少数派] <a href="https://sspai.com/post/120297" target="_blank" class="news-link">2026 全球主流 AI 大模型实测盘点</a> [12] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E5%BD%93AI%E5%9B%9E%E7%AD%94%E4%BA%BA%E5%BA%94%E8%AF%A5%E6%80%8E%E6%A0%B7%E5%BA%A6%E8%BF%87%E4%B8%80%E7%94%9F" target="_blank" class="news-link">当AI回答人应该怎样度过一生</a> [13] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/410.htm" target="_blank" class="news-link">Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据</a> [14] <font color='grey'>- 04时48分</font><br>[GitHub] <a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" class="news-link">ZhuLinsen / daily_stock_analysis</a> [14] <font color='grey'>- 04时48分</font><br>[今日头条] <a href="https://www.toutiao.com/trending/7721612627650022922/" target="_blank" class="news-link">毛宁向世界分享AI复原后的圆明园</a> [16] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB" target="_blank" class="news-link">AI版电锯人打雪仗动画</a> [16] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/400.htm" target="_blank" class="news-link">科技巨头争相招聘能源专家，应对 AI 数据中心庞大电力需求</a> [19] <font color='grey'>- 04时48分</font><br>[贴吧] <a href="https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375160&amp;amp;topic_name=AI%E7%84%A6%E8%99%91%E7%9A%84%E8%A7%A3%E8%8D%AF%E6%98%AF%E7%9D%A1%E5%A4%A7%E8%A7%89" target="_blank" class="news-link">AI焦虑的解药是睡大觉</a> [20] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/399.htm" target="_blank" class="news-link">OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍</a> [20] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E8%8A%B13%E5%B0%8F%E6%97%B6%E7%8B%AC%E7%AB%8B%E8%87%AA%E5%88%B6%E8%A5%BF%E6%B8%B8%E7%9F%AD%E7%89%87" target="_blank" class="news-link">AI花3小时独立自制西游短片</a> [21] <font color='grey'>- 04时48分</font><br>[少数派] <a href="https://sspai.com/post/120090" target="_blank" class="news-link">淘宝开店两年多，我开始用 AI 打理自己的生意</a> [21] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC" target="_blank" class="news-link">OpenAI声称实验AI虚拟办婚礼</a> [22] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/397.htm" target="_blank" class="news-link">亚马逊首次向第三方个人 AI 助手开放购物服务，Instinct 率先接入商品信息</a> [22] <font color='grey'>- 04时48分</font><br>[百度热搜] <a href="https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E5%80%9FAI%E5%92%8C%E7%AB%A0%E8%8E%B9%E9%A2%96%E5%90%88%E5%94%B1%E5%94%B1%E5%88%B0%E5%93%AD" target="_blank" class="news-link">妈妈借AI和章莹颖合唱唱到哭</a> [23] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/394.htm" target="_blank" class="news-link">苹果请求驳回 OpenAI 反诉，称其观点站不住脚、只是在转移法院的注意力</a> [24] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/392.htm" target="_blank" class="news-link">OpenAI 与 Anthropic 被曝拟出售未公开前沿 AI 模型的访问权限，部分交易或达数亿美元</a> [25] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/391.htm" target="_blank" class="news-link">OpenAI 推出 Voyager 项目：向少数企业开放前沿 AI 能力，首款模型 GPT-Ada 覆盖芯片设计、机器人等方向</a> [26] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/390.htm" target="_blank" class="news-link">广汽埃安 AION i60 登陆香港，意向价 25.99 万港元</a> [27] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%81%9A%E5%9B%BD%E9%A3%8E%E7%89%88%E6%96%97%E6%88%98%E8%83%9C%E4%BD%9B" target="_blank" class="news-link">用AI做国风版斗战胜佛</a> [28] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/388.htm" target="_blank" class="news-link">赛豆科技 AIVA 总裁李博回应与火山引擎合作：深度共创，不涉相关股权</a> [29] <font color='grey'>- 04时48分</font><br>[百度热搜] <a href="https://www.baidu.com/s?wd=AI%E7%82%92%E8%82%A1+%E7%9C%9F%E8%83%BD%E2%80%9C%E7%A8%B3%E8%B5%9A%E4%B8%8D%E8%B5%94%E2%80%9D%E5%90%97" target="_blank" class="news-link">AI炒股 真能“稳赚不赔”吗</a> [30] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">国产 中国</td>
+                <td class="count">19</td>
+                <td class="percentage">5.09%</td>
+                <td class="titles">[抖音] <a href="https://www.douyin.com/hot/2823080" target="_blank" class="news-link">世行上调2026年中国经济增速预期</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 04时48分</font><br>[微博] <a href="https://s.weibo.com/weibo?q=%23%E7%94%B2%E4%BA%A2%E5%93%A5%E5%8F%96%E6%B6%88%E4%B8%9C%E4%BA%AC%E7%9B%B4%E6%92%AD%E5%90%8E%E5%8F%91%E4%B8%AD%E5%9B%BD%E8%A1%8C%E5%86%85%E5%AE%B9%23&amp;t=31&amp;band_rank=5&amp;Refer=top" target="_blank" class="news-link">甲亢哥取消东京直播后发中国行内容</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/6185ce044e4c4656ad3c1db2d8eba700.html" target="_blank" class="news-link">世界银行上调中国经济增速预期</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2117935729041065657" target="_blank" class="news-link">14 岁中国小将李昊炎在巴萨梯队 9 场 9 球替补 3 分钟双响，这一表现含金量有多高？</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 04时48分</font><br>[澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34751951" target="_blank" class="news-link">对台湾广播主持人徐曼逝世，系中国第一个广播节目主持人</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 04时48分</font><br>[凤凰网] <a href="https://original.ifeng.com/c/8z2ZRMA897F" target="_blank" class="news-link">15位顶级科学家接连离开美国，目的地：中国</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 04时48分</font><br>[今日头条] <a href="https://www.toutiao.com/trending/7721665087395597834/" target="_blank" class="news-link">中国篮协2人被查</a> [12] <font color='grey'>- 04时48分</font><br>[虎扑] <a href="https://bbs.hupu.com/644817891.html" target="_blank" class="news-link">现在网络上有种观点是：“大部分中国人的婚礼是穷人 cos 有钱人的一天”</a> [13] <font color='grey'>- 04时48分</font><br>[澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34751187" target="_blank" class="news-link">中国军网：日本在国际舞台受冷落？全是高市一个人的黑锅吗？</a> [14] <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2116896762359308320" target="_blank" class="news-link">安卓厂商开始治理 App 内存占用，荣耀、 OPPO「公平运存机制」获中国信通院认证，能解决内存痛点吗？</a> [18] <font color='grey'>- 04时48分</font><br>[虎扑] <a href="https://bbs.hupu.com/644795106.html" target="_blank" class="news-link">X热议：韩国人在中国生活后的感受 ​！</a> [19] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/4919597442ff4180be57c6d544c821be.html" target="_blank" class="news-link">外电：中国车企瞄准海外皮卡市场</a> [22] <font color='grey'>- 04时48分</font><br>[今日头条] <a href="https://www.toutiao.com/trending/7721283990438756393/" target="_blank" class="news-link">邱震海：美国决定不了中国买不买芯片</a> [23] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/1bbdef12395e4ca1b022bdd4520aa118.html" target="_blank" class="news-link">“中餐”入遗守护中国人的饮食记忆</a> [23] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/bc2368a1fc2d4e859cde3cd66ade7177.html" target="_blank" class="news-link">外媒综述：中国电动汽车产业扩大领先优势</a> [24] <font color='grey'>- 04时48分</font><br>[百度热搜] <a href="https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E2%80%9C%E6%95%B0%E5%AD%97%E6%B8%B8%E6%B0%91%E2%80%9D%E4%B8%BA%E4%BD%95%E6%8A%8A%E4%B8%AD%E5%9B%BD%E6%8E%92%E7%AC%AC%E4%B8%80" target="_blank" class="news-link">美国“数字游民”为何把中国排第一</a> [25] <font color='grey'>- 04时48分</font><br>[贴吧] <a href="https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375118&amp;amp;topic_name=%E5%8D%B0%E5%BA%A6%E5%A5%B3%E6%BC%94%E5%91%98%E6%97%85%E8%A1%8C15%E5%A4%A9%E7%8C%9B%E5%A4%B8%E4%B8%AD%E5%9B%BD" target="_blank" class="news-link">印度女演员旅行15天猛夸中国</a> [28] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/20/0df567595dcc47758c9508e078374587.html" target="_blank" class="news-link">特朗普称“芯片在中国台湾制造”，震动岛内</a> [30] <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%BE%8B%E6%94%BF%E6%96%B0%E5%89%A7%E6%9C%89%E5%A4%9A%E6%95%A2%E6%8B%8D" target="_blank" class="news-link">国产律政新剧有多敢拍</a> [30] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">10</td>
+                <td class="percentage">2.68%</td>
+                <td class="titles">[百度热搜] <a href="https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E4%B8%9C%E4%BA%AC%E6%88%BF%E4%BB%B7%E5%A4%A7%E5%B4%A9%E7%9B%98" target="_blank" class="news-link">日本东京房价大崩盘</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 04时48分</font><br>[凤凰网] <a href="https://news.ifeng.com/c/8z2XRDS9oNO" target="_blank" class="news-link">韩国央行与李在明政府正面交锋：酝酿76年来首次大罢工</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/40cf2b74eb8740d5b8ac46c592109e2d.html" target="_blank" class="news-link">日本关西商界时隔两年访华 盼推动两国经贸交流</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 04时48分</font><br>[凤凰网] <a href="https://news.ifeng.com/c/8z31c3Sly5M" target="_blank" class="news-link">隔15年9个月！日本福岛部分区域解除避难指示，居民返乡</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/414.htm" target="_blank" class="news-link">两起数据泄露事件波及上亿用户，美国电信巨头 AT&amp;T 同意支付 5900 万美元与 43 个州和解</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 04时48分</font><br>[凤凰网] <a href="https://news.ifeng.com/c/8z31c3Sly53" target="_blank" class="news-link">印有特朗普肖像，47枚美国建国250周年纪念金币全数成交</a> [11] <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2118409794600166242" target="_blank" class="news-link">日本东京房价大崩盘，中心二手房挂牌价创 21 年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？</a> [13] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/5cc0bce80a91403694c23c9a6c82dfb7.html" target="_blank" class="news-link">近六成日本受访者认为：小泉进次郎要负责</a> [15] <font color='grey'>- 04时48分</font><br>[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/20/3fcf0fea47434878aa5da0904275aed2.html" target="_blank" class="news-link">日本将在硫磺岛建设战机基地</a> [28] <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/389.htm" target="_blank" class="news-link">日本最大信托银行三井住友信托银行：850 份包含银行卡密码的信息记录可能泄露</a> [28] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">DeepSeek</td>
+                <td class="count">8</td>
+                <td class="percentage">2.14%</td>
+                <td class="titles">[今日头条] <a href="https://www.toutiao.com/trending/7721726483252645418/" target="_blank" class="news-link">DeepSeek将首次向普通用户收费</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 04时48分</font><br>[知乎] <a href="https://www.zhihu.com/question/2118435357071091566" target="_blank" class="news-link">DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 04时48分</font><br>[bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD" target="_blank" class="news-link">DeepSeek将推出付费功能</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 04时48分</font><br>[百度热搜] <a href="https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9" target="_blank" class="news-link">DeepSeek将首次向普通用户收费</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 04时48分</font><br>[微博] <a href="https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23&amp;t=31&amp;band_rank=6&amp;Refer=top" target="_blank" class="news-link">DeepSeek将向普通用户收费</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 04时48分</font><br>[抖音] <a href="https://www.douyin.com/hot/2824672" target="_blank" class="news-link">DeepSeek将首次向普通用户收费</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 04时48分</font><br>[GitHub] <a href="https://github.com/deepseek-ai/3FS" target="_blank" class="news-link">deepseek-ai / 3FS</a> [13] <font color='grey'>- 04时48分</font><br>[远景论坛] <a href="https://bbs.pcbeta.com/viewthread-2085943-1-1.html" target="_blank" class="news-link">Win11 27H2 29xxx 支持 PQC Secure Boot，这个是升级 BIOS、或者是主板上需要增加专门的芯片来支持这个功能了?(DeepSeek V4.1)</a> [13] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">英伟达 NVIDIA</td>
+                <td class="count">3</td>
+                <td class="percentage">0.8%</td>
+                <td class="titles">[GitHub] <a href="https://github.com/NVIDIA/garak" target="_blank" class="news-link">NVIDIA / garak</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 04时48分</font><br>[远景论坛] <a href="https://bbs.pcbeta.com/viewthread-2085968-1-1.html" target="_blank" class="news-link">NVIDIA RTX Spark 电脑系统初始化前备份</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/398.htm" target="_blank" class="news-link">三星电机：英伟达 Rubin GPU 基板进入认证流程，2027H2 量产</a> [21] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">谷歌 google</td>
+                <td class="count">2</td>
+                <td class="percentage">0.54%</td>
+                <td class="titles">[GitHub] <a href="https://github.com/google/GNM" target="_blank" class="news-link">google / GNM</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 04时48分</font><br>[IT之家] <a href="https://www.ithome.com/1/045/407.htm" target="_blank" class="news-link">消息称谷歌将为安卓系统新增 USB 打印功能，无需联网即可让手机直连打印机</a> [16] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td class="word">华为 鸿蒙</td>
+                <td class="count">1</td>
+                <td class="percentage">0.27%</td>
+                <td class="titles">[少数派] <a href="https://sspai.com/post/120224" target="_blank" class="news-link">当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事</a> [14] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td class="word">微软</td>
+                <td class="count">1</td>
+                <td class="percentage">0.27%</td>
+                <td class="titles">[知乎] <a href="https://www.zhihu.com/question/2117536488628004251" target="_blank" class="news-link">如何看待微软前副总裁，沈向洋院士忠告：AI 时代中国孩子们最该学语文与数学，而非英语与编程？</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>9</td>
+                <td class="word">AMD</td>
+                <td class="count">1</td>
+                <td class="percentage">0.27%</td>
+                <td class="titles">[IT之家] <a href="https://www.ithome.com/1/045/387.htm" target="_blank" class="news-link">同德时隔 17 年再度推出 AMD 平台产品，搭载锐龙 AI Max+ 395 的迷你主机亮相</a> [30] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>10</td>
+                <td class="word">机器人</td>
+                <td class="count">1</td>
+                <td class="percentage">0.27%</td>
+                <td class="titles">[参考消息] <a href="https://ckxxapp.ckxx.net/pages/2026/12/21/d2b2cf0e914942bab9d4cbe1d895ac69.html" target="_blank" class="news-link">从智能牛项圈到除草机器人 澳新农业科技“耕种”全球</a> [17] <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+            <tr>
+                <td>11</td>
+                <td class="word">科技</td>
+                <td class="count">1</td>
+                <td class="percentage">0.27%</td>
+                <td class="titles">[少数派] <a href="https://sspai.com/post/120730" target="_blank" class="news-link">这个跨年夜，来贵阳和科技一起过节</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 04时48分</font></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
