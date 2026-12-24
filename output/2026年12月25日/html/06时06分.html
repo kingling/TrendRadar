@@ -1,0 +1,103 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 72</p><p>生成时间: 2026-12-25 06:06:03</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">7</td>
+                <td class="percentage">9.72%</td>
+                <td class="titles"><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34592399" target="_blank" class="news-link">实测7款国产大模型写年终总结，AI能读懂你的工作吗</a> [16] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2118582122642401017" target="_blank" class="news-link">美国众议院以 331 票赞成通过限制中国获取先进 AI 芯片的法案，送到特朗普桌上后他会签吗？</a> [16] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=AI%E2%80%9C%E6%98%8E%E6%98%9F%E6%81%8B%E4%BA%BA%E2%80%9D+%E7%8E%A9%E6%A2%97%E8%BF%98%E6%98%AF%E8%B6%8A%E7%95%8C" target="_blank" class="news-link">AI“明星恋人” 玩梗还是越界</a> [20] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644858249.html" target="_blank" class="news-link">大家怎么看这个观点？闭源 AI 最新的顶级模型，开始不再给普通人用了。</a> [21] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [抖音] <a href="https://www.douyin.com/hot/2831225" target="_blank" class="news-link">AI短剧和公益的适配度</a> [25] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E7%94%A8AI%E6%94%B9%E7%BC%96%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B2077" target="_blank" class="news-link">用AI改编赛博朋克2077</a> [28] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E6%B1%82%E8%81%8C%E8%80%85%E5%92%8C%E6%8B%9B%E8%81%98%E4%BC%81%E4%B8%9A%E5%9C%A8%E7%94%A8AI%E9%AD%94%E6%B3%95%E5%AF%B9%E8%BD%B0" target="_blank" class="news-link">求职者和招聘企业在用AI魔法对轰</a> [30] <font color='grey'>- 06时06分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">国产 中国</td>
+                <td class="count">6</td>
+                <td class="percentage">8.33%</td>
+                <td class="titles"><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7722400317702292019/" target="_blank" class="news-link">中国明星侧颜火到海外</a> [13] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644864216.html" target="_blank" class="news-link">日本网民灵魂发问：中国人吃那么油，为什么特别肥胖的人很少？</a> [13] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7722433060973675034/" target="_blank" class="news-link">雷军：中国手机市场竞争太离谱</a> [17] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34779019" target="_blank" class="news-link">巴西就1964年军政府时期迫害9名中国公民正式道歉</a> [18] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E7%9A%84%E5%88%A9%E6%B6%A6%E5%8E%BB%E5%93%AA%E4%BA%86" target="_blank" class="news-link">中国汽车业的利润去哪了</a> [19] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644853834.html" target="_blank" class="news-link">中国半导体行业发声，形势一片黑暗呀</a> [24] <font color='grey'>- 06时06分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">5</td>
+                <td class="percentage">6.94%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2119101988713542385" target="_blank" class="news-link">如果美国率先研发出 AGI，并因此引发真正意义上的工业革命，我们如何应对？</a> [11] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2119467833084137760" target="_blank" class="news-link">日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？</a> [14] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644884048.html" target="_blank" class="news-link">日本对speed的态度媒体都看不下去了</a> [14] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2115805665172255576" target="_blank" class="news-link">日本将「岚」选为 2026 年度汉字，浓缩了日本怎样的年度记忆？又折射出哪些社会情绪？</a> [20] <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/644866235.html" target="_blank" class="news-link">现在美国国会新通过的半导体管制，与当年汉朝对匈奴的盐铁管制如出一辙</a> [29] <font color='grey'>- 06时06分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">字节</td>
+                <td class="count">2</td>
+                <td class="percentage">2.78%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2119545259558564985" target="_blank" class="news-link">曝字节跳动前 AI 负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 06时06分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E5%90%B4%E6%B0%B8%E8%BE%89%E5%B0%86%E7%A6%BB%E5%BC%80%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%23&amp;t=31&amp;band_rank=25&amp;Refer=top" target="_blank" class="news-link">吴永辉将离开字节跳动</a> [25] <font color='grey'>- 06时06分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
