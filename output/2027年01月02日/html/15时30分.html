@@ -1,0 +1,151 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 206</p><p>生成时间: 2027-01-02 15:30:50</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">13</td>
+                <td class="percentage">6.31%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/952.htm" target="_blank" class="news-link">AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2122029336039518243" target="_blank" class="news-link">安徽卫视推出主持人、观众、演员全员 AI 阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对 AI 脸厌烦了？</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/949.htm" target="_blank" class="news-link">直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2027/01/02/cfbacec5e5df43218a21f19a491ec57b.html" target="_blank" class="news-link">西媒展望2027年全球金融市场：人工智能的“兑现之年”？</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/945.htm" target="_blank" class="news-link">马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人</a> <font color='red'><strong>[8]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/943.htm" target="_blank" class="news-link">一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [今日头条] <a href="https://www.toutiao.com/trending/7726029388252709386/" target="_blank" class="news-link">韦东奕7年一剑论文差点被AI抢发</a> [15] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E9%9F%A6%E4%B8%9C%E5%A5%957%E5%B9%B4%E4%B8%80%E5%89%91%E8%AE%BA%E6%96%87%E5%B7%AE%E7%82%B9%E8%A2%ABAI%E6%8A%A2%E5%8F%91" target="_blank" class="news-link">韦东奕7年一剑论文差点被AI抢发</a> [15] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/935.htm" target="_blank" class="news-link">砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意</a> [17] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E6%B8%B8%E6%88%8F%E8%B5%9A%E9%92%B1%E9%80%9F%E5%BA%A6%E6%9C%89%E5%A4%9A%E5%BF%AB" target="_blank" class="news-link">AI游戏赚钱速度有多快</a> [23] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=AI%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93" target="_blank" class="news-link">AI数学成果年度总结</a> [26] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E8%80%97%E6%97%B6%E4%B8%80%E5%B9%B4%E7%94%A8AI%E5%88%B6%E4%BD%9C%E5%8A%A8%E7%94%BB%E7%89%88%E7%82%8E%E6%8B%B3" target="_blank" class="news-link">耗时一年用AI制作动画版炎拳</a> [27] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=2026%E5%B9%B4AI%E8%BF%9B%E6%AD%A5%E6%9C%89%E5%A4%9A%E5%A4%B8%E5%BC%A0" target="_blank" class="news-link">2026年AI进步有多夸张</a> [28] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">11</td>
+                <td class="percentage">5.34%</td>
+                <td class="titles"><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8" target="_blank" class="news-link">美国以色列再袭伊朗 为何是现在</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E9%9F%A9%E5%9B%BD%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E0%E5%85%83%E5%90%83%E7%95%AA%E8%8C%84%E9%94%85%23&amp;t=31&amp;band_rank=1&amp;Refer=top" target="_blank" class="news-link">韩国人在海底捞0元吃番茄锅</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [凤凰网] <a href="https://news.ifeng.com/c/8zMAEQ6pqre" target="_blank" class="news-link">看了特朗普列举的开战理由，只能说美国连演都不演了</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [贴吧] <a href="https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28390293&amp;amp;topic_name=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD" target="_blank" class="news-link">美国对伊朗发动大规模空袭</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2027/01/02/a392d67617b64995a1792fbaf6688bd1.html" target="_blank" class="news-link">外媒：美汽车进口禁令“最大输家是美国消费者”</a> <font color='red'><strong>[10]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [凤凰网] <a href="https://news.ifeng.com/c/8zM4lAL5vK9" target="_blank" class="news-link">万斯发文为美国军人祈福，评论区不买账</a> [11] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [凤凰网] <a href="https://news.ifeng.com/c/8zLsNGVwaks" target="_blank" class="news-link">新年第一枪，美国打向加拿大，倒霉的却是日本</a> [12] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BC%8A%E6%8B%89%E5%85%8B%E4%BD%BF%E9%A6%86%E9%81%AD%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%A2%AD%E5%87%BB" target="_blank" class="news-link">美国驻伊拉克使馆遭无人机袭击</a> [13] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/939.htm" target="_blank" class="news-link">日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才</a> [13] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [澎湃新闻] <a href="https://m.thepaper.cn/newsDetail_forward_34834664" target="_blank" class="news-link">美使馆发安全警报，特朗普称美国正从古巴撤侨</a> [18] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/882.htm" target="_blank" class="news-link">继任天堂后，索尼集团旗下 5 家公司向美国政府提起诉讼，要求返还关税</a> [30] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">国产 中国</td>
+                <td class="count">6</td>
+                <td class="percentage">2.91%</td>
+                <td class="titles"><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2027/01/02/5cf1357040d34d80a6e939b2ae31bcf5.html" target="_blank" class="news-link">港媒：国际社会感受中国“软实力时刻”</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2027/01/02/4c9861562097426e875518dda15d71fc.html" target="_blank" class="news-link">中国秦汉文物展亮相俄罗斯 参观人数或创纪录</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [虎扑] <a href="https://bbs.hupu.com/645089124.html" target="_blank" class="news-link">挪威末班巴士拒载20多名持票中国游客，司机摔手机推人下车，道歉就完了？</a> [12] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E5%A4%8D%E8%81%94%E6%98%AF%E5%9B%BD%E4%BA%A7%E5%8F%A4%E8%A3%85%E5%89%A7" target="_blank" class="news-link">假如复联是国产古装剧</a> [15] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1" target="_blank" class="news-link">俄罗斯民众不畏严寒观看中国烟花</a> [20] <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/929.htm" target="_blank" class="news-link">从国外系统到国产自研，中国航信自主可控离港平台在北京首都机场启用</a> [22] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">华为 鸿蒙</td>
+                <td class="count">2</td>
+                <td class="percentage">0.97%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/955.htm" target="_blank" class="news-link">跨年夜遭验证码轰炸，韩路赞华为手机自动屏蔽“真贴心”</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 15时30分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/951.htm" target="_blank" class="news-link">中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">比亚迪</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/937.htm" target="_blank" class="news-link">比亚迪 2026 年销量破 460 万夺冠，王传福新年向经销商发近 10 亿元红包</a> [15] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">宇树</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=11%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%A4%8D%E5%88%BB%E5%AE%87%E6%A0%91%E8%BD%AC%E7%AC%94&amp;t=31&amp;band_rank=29&amp;Refer=top" target="_blank" class="news-link">11行代码复刻宇树转笔</a> [29] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td class="word">英伟达 NVIDIA</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/954.htm" target="_blank" class="news-link">英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td class="word">AMD</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/931.htm" target="_blank" class="news-link">龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产</a> [20] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>9</td>
+                <td class="word">谷歌 google</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/889.htm" target="_blank" class="news-link">谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价</a> [24] <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>10</td>
+                <td class="word">核能</td>
+                <td class="count">1</td>
+                <td class="percentage">0.49%</td>
+                <td class="titles"><div class='new-title'>🆕 [参考消息] <a href="https://ckxxapp.ckxx.net/pages/2027/01/02/8b9e5bef843b411e8842e2c709ff4f17.html" target="_blank" class="news-link">艾森科特：美以针对伊朗核能力发起联合军事行动</a> <font color='red'><strong>[2]</strong></font> <font color='grey'>- 15时30分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
