@@ -1,0 +1,135 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>频率词统计报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            h1, h2 { color: #333; }
+            table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+            tr:nth-child(even) { background-color: #f9f9f9; }
+            .word { font-weight: bold; }
+            .count { text-align: center; }
+            .percentage { text-align: center; }
+            .titles { max-width: 500px; }
+            .source { color: #666; font-style: italic; }
+            .error { color: #d9534f; }
+            .news-link { 
+                color: #007bff; 
+                text-decoration: none; 
+                border-bottom: 1px dotted #007bff;
+            }
+            .news-link:hover { 
+                color: #0056b3; 
+                text-decoration: underline; 
+            }
+            .news-link:visited { 
+                color: #6f42c1; 
+            }
+            .no-link { 
+                color: #333; 
+            }
+            .new-title {
+                background-color: #fff3cd;
+                border: 1px solid #ffc107;
+                border-radius: 3px;
+                padding: 2px 6px;
+                margin: 2px 0;
+            }
+            .new-section {
+                background-color: #d1ecf1;
+                border: 1px solid #bee5eb;
+                border-radius: 5px;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .new-section h3 {
+                color: #0c5460;
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>频率词统计报告</h1>
+    <p>报告类型: 实时分析</p><p>总标题数: 114</p><p>生成时间: 2027-01-02 08:53:33</p>
+        <table>
+            <tr>
+                <th>排名</th>
+                <th>频率词</th>
+                <th>出现次数</th>
+                <th>占比</th>
+                <th>相关标题</th>
+            </tr>
+    
+            <tr>
+                <td>1</td>
+                <td class="word">美国 日本 韩国</td>
+                <td class="count">5</td>
+                <td class="percentage">4.39%</td>
+                <td class="titles"><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD" target="_blank" class="news-link">美国对伊朗发动新一轮大规模空袭</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%23&amp;t=31&amp;band_rank=1&amp;Refer=top" target="_blank" class="news-link">美国对伊朗发动大规模空袭</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [抖音] <a href="https://www.douyin.com/hot/2853009" target="_blank" class="news-link">美国对伊朗发动大规模空袭</a> <font color='red'><strong>[1]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2122273599398614875" target="_blank" class="news-link">美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？</a> <font color='red'><strong>[3]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/854.htm" target="_blank" class="news-link">一代拉力神车落幕！斯巴鲁翼豹将在日本停产停售，35 年历史画上句号</a> <font color='red'><strong>[4]</strong></font> <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>2</td>
+                <td class="word">ai 人工智能</td>
+                <td class="count">3</td>
+                <td class="percentage">2.63%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/853.htm" target="_blank" class="news-link">纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2118843883635470379" target="_blank" class="news-link">AI 让所有人都拥有了「牛顿」般的知识量，为什么有了同样的工具，人们能取得的成就依然千差万别？</a> [15] <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [微博] <a href="https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88%E7%A7%B0%E8%AE%BA%E6%96%87AI%E6%84%9F%E5%A4%AA%E9%87%8D%E5%8F%96%E6%B6%88%E9%A2%84%E7%AD%94%E8%BE%A9&amp;t=31&amp;band_rank=20&amp;Refer=top" target="_blank" class="news-link">导师称论文AI感太重取消预答辩</a> [20] <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>3</td>
+                <td class="word">比亚迪</td>
+                <td class="count">2</td>
+                <td class="percentage">1.75%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2122410158831825050" target="_blank" class="news-link">比亚迪 2026 年销量突破 460 万辆，海外销量首次超过 180 万辆，同比增长 76.5%，如何评价这一成绩？</a> <font color='red'><strong>[5]</strong></font> <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [百度热搜] <a href="https://www.baidu.com/s?wd=%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%99%BB%E9%A1%B6%E5%85%A8%E7%90%83%E6%96%B0%E8%83%BD%E6%BA%90%E8%BD%A6%E9%94%80%E5%86%A0" target="_blank" class="news-link">比亚迪登顶全球新能源车销冠</a> [28] <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>4</td>
+                <td class="word">国产 中国</td>
+                <td class="count">2</td>
+                <td class="percentage">1.75%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2113752946840290563" target="_blank" class="news-link">冶金史上，古代中国发明高炉后，为什么在很长时期内只有中国广泛使用，而没有广泛传播到其他文明和地区？</a> [19] <font color='grey'>- 08时53分</font></div><br><div class='new-title'>🆕 [bilibili 热搜] <a href="https://search.bilibili.com/all?keyword=2026%E5%9B%BD%E4%BA%A7%E5%89%A7%E8%8D%92%E8%B0%AC%E5%A4%A7%E8%B5%8F" target="_blank" class="news-link">2026国产剧荒谬大赏</a> [24] <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>5</td>
+                <td class="word">华为 鸿蒙</td>
+                <td class="count">1</td>
+                <td class="percentage">0.88%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/851.htm" target="_blank" class="news-link">IT早报 0102：首个非华为官方应用微信鸿蒙版安装量破亿；车企全年销量比亚迪吉利奇瑞前三；曝鸿蒙智行尚界主导权归上汽；微信公众号上线语音评论功能...</a> <font color='red'><strong>[7]</strong></font> <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>6</td>
+                <td class="word">字节</td>
+                <td class="count">1</td>
+                <td class="percentage">0.88%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2116194532253623619" target="_blank" class="news-link">很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？</a> <font color='red'><strong>[6]</strong></font> <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>7</td>
+                <td class="word">微软</td>
+                <td class="count">1</td>
+                <td class="percentage">0.88%</td>
+                <td class="titles"><div class='new-title'>🆕 [IT之家] <a href="https://www.ithome.com/1/050/849.htm" target="_blank" class="news-link">微软 XBOX CEO 夏尔马：去年 12 月诞生的新游戏，数量或超 2026 年前历史总和</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+            <tr>
+                <td>8</td>
+                <td class="word">科技</td>
+                <td class="count">1</td>
+                <td class="percentage">0.88%</td>
+                <td class="titles"><div class='new-title'>🆕 [知乎] <a href="https://www.zhihu.com/question/2122382423480722915" target="_blank" class="news-link">本科高薪专业从传统 IT 向芯片、集成电路和智能制造转移，反映了怎样的变化？硬科技专业为何越来越香？</a> <font color='red'><strong>[9]</strong></font> <font color='grey'>- 08时53分</font></div></td>
+            </tr>
+        
+        </table>
+    
+    </body>
+    </html>
+    
